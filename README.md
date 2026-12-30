@@ -35,8 +35,29 @@ Copy these three files into Ryujinx's mod folder for the game:
 - `<Ryujinx data>` is `~/Library/Application Support/Ryujinx` on macOS
   (File → Open Ryujinx Folder).
 - Skyline: <https://github.com/skyline-dev/skyline/releases>
-- For best results set Ryujinx to docked mode, shader cache on, VSync off.
-- A ruleset with stage morph on makes each match show two stages.
+
+## Ryujinx settings for the fastest generation
+
+A shader is cached the first time the game draws with it, so the goal is
+simply to get through as many matches per hour as possible.
+
+| Setting | Where | Value | Why |
+| --- | --- | --- | --- |
+| Shader cache | Settings → Graphics | On | Without it nothing is kept |
+| VSync | Settings → Graphics, or the status bar | Unbounded | Removes the 60 fps cap |
+| Turbo multiplier | Settings → System | 400 % | Lets the game clock run up to 4× faster; turn turbo on with its hotkey (Settings → Input → Keyboard Hotkeys) once the game is running |
+| Docked mode | Settings → System, or the status bar | The mode you play in | So the cache matches what you will play |
+| Resolution scale | Settings → Graphics | Native (1×) | Higher only slows the run down; it adds no shaders |
+| Graphics backend | Settings → Graphics | The one you play with | Each backend has its own cache |
+| PPTC | Settings → System | On | Faster boot on the next runs |
+| Stub logs | Settings → Logging | Off | The game produces a lot of them |
+
+In the game, use a ruleset with **stage morph on** (any interval): each match
+then shows two stages instead of one. The mod sets the switch to halfway
+through the match. Items and Final Smash meter on draw more effects.
+
+Leave the window visible. The first time through the stage list is the slow
+one, because every new shader has to be compiled; later rounds run faster.
 
 ## Playing normally again
 
