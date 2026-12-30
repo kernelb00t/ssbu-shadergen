@@ -9,6 +9,10 @@ different set of fighters and stages every match, until you close it.
 
 **Works with game version 13.0.3 only.** On any other version it does nothing.
 
+> **Disclaimer:** this project is vibecoded: the code was written by an AI.
+> It is used by a human and should be mostly functional, but expect rough
+> edges, and back up your save before trying it.
+
 ## What it does
 
 1. Goes from the title screen to Smash, with the ruleset you used last.
