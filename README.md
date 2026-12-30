@@ -99,6 +99,18 @@ The plugin is then at `target/aarch64-skyline-switch/release/libshadergen.nro`.
   costumes are not.
 - How it works, and what it took to find out, is in [NOTES.md](NOTES.md).
 
+## Alternative: no shader cache at all
+
+[nxnative](https://github.com/seedds/nxnative) is a different approach for
+Apple silicon Macs, iPhone and iPad. It is not an emulator: it packs your own
+copy of the game into a native app, and compiles all of the game's shaders
+when the app is built (about 31,000 pipelines for SSBU, according to its
+[notes on the game](https://github.com/seedds/nxnative/blob/main/dm/games/01006A800016E000/README.md)).
+There is then nothing to generate while playing, so this mod is not needed
+there, and it does not run there either (it relies on Skyline and Ryujinx).
+
+Its notes are written for game version 13.0.5.
+
 ## License
 
 [MIT](LICENSE)
