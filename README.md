@@ -98,3 +98,7 @@ The plugin is then at `target/aarch64-skyline-switch/release/libshadergen.nro`.
 - Only the main Smash mode is covered. Menus, other modes and alternate
   costumes are not.
 - How it works, and what it took to find out, is in [NOTES.md](NOTES.md).
+
+## License
+
+[MIT](LICENSE)
